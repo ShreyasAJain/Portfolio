@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.local
+tsconfig.tsbuildinfo
+.vercel/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+# Keep raw giant originals & temporary source copy ignored from Vite deploy repo
+/images/
+/docs/
+/Resume_Updated.pdf
+/style.css

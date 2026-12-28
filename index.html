@@ -1,220 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shreyas Jain | Engineering Portfolio</title>
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-  <!-- Navbar -->
-  <header>
-    <div class="logo">
-      <a href="#"><img src="images/logo-light.png" alt="Logo" id="logo-img" class="logo-img"></a>
-    </div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#photography">Photography</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div class="theme-toggle" id="theme-toggle">
-      <span class="sun">🔆</span>
-      <span class="moon">🌑</span>
-    </div>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-text">
-      <img src="images/profile.jpg" alt="Profile Photo" class="profile-pic" />
-      <h1>Hi, I'm <span>Shreyas A Jain</span></h1>
-      <p>An Engineering Student passionate about Electronics, IoT, and Creativity.</p>
-      <a href="#projects" class="btn">View My Work</a>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about" class="about">
-    <h2>About Me</h2>
-    <div class="section-line"></div>
-    <p>
-      I'm an engineering student specializing in Electronics and Telecommunication, with interests in embedded systems, IoT, and creative innovation. 
-      Besides engineering, I’m passionate about capturing the world through my lens — photography helps me express ideas beyond circuits and code.
-    </p>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects" class="projects">
-    <h2>Engineering Projects</h2>
-    <div class="section-line"></div>
-
-    <div class="project-carousel-wrapper">
-      <div class="project-carousel">
-        <div class="project-card">
-          <h3>LoRa-Based NPK Monitoring System</h3>
-          <p>Designed an IoT system to monitor soil nutrients in real time using LoRa and Supabase. Includes mobile alerts and dashboard visualization for soil health monitoring.</p>
-        </div>
-        <div class="project-card">
-          <h3>Smart Health Band</h3>
-          <p>Developed a wearable prototype capable of SPO2 and heart rate monitoring, with mobile app integration and real-time health feedback.</p>
-        </div>
-        <div class="project-card">
-          <h3>Control Systems Visualizer</h3>
-          <p>A MATLAB project to analyze Routh’s array, Root Locus, and Bode plots interactively. Features dynamic graphs for teaching control systems concepts.</p>
-        </div>
-        <div class="project-card">
-          <h3>Line Following Robot</h3>
-          <p>Built an autonomous line-following robot using sensors and microcontrollers for precise path tracking. Includes obstacle detection and speed control.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills">
-    <h2>Skills</h2>
-    <div class="section-line"></div>
-    <ul class="skill-list">
-      <li>C</li>
-      <li>C++</li>
-      <li><a href="https://www.w3schools.com/html/" target="_blank">HTML & CSS</a></li>
-      <li><a href="https://www.python.org/" target="_blank">Python</a></li>
-      <li><a href="https://www.java.com/" target="_blank">Java</a></li>
-      <li>DSA</li>
-      <li><a href="https://spring.io/projects/spring-boot" target="_blank">SpringBoot</a></li>
-      <li><a href="https://www.mathworks.com/products/matlab.html" target="_blank">MATLAB</a></li>
-      <li>Embedded Systems</li>
-      <li>IoT & LoRa</li>
-      <li>Supabase</li>
-    </ul>
-  </section>
-
-  <!-- Education Section -->
-  <section id="education" class="education">
-    <h2>Education</h2>
-    <div class="education-grid">
-      <div class="education-card">
-        <h3>10th Standard</h3>
-        <span>2020 - 2021</span>
-        <p>Completed 10th standard at  <b>Seshadripurram English Medium High School</b> with excellent grades in science and mathematics.</p>
-      </div>
-      <div class="education-card">
-        <h3>11th - 12th Standard</h3>
-        <span>2021 - 2023</span>
-        <p>Completed Higher Secondary Education (Science Stream) at  <b>Masters PU College</b>, excelling in Physics, Chemistry, Mathematics and Computer science.</p>
-      </div>
-      <div class="education-card">
-        <h3>Bachelor of Engineering</h3>
-        <span>2023 - Present</span>
-        <p>Pursuing Electronics & Telecommunication Engineering at <b>Siddaganga Institute of Technology</b>, focusing on Embedded Systems, IoT, and Control Systems.</p>
-      </div>
-    </div>
-    <div class="resume-container">
-      <a href="docs/Resume.pdf" target="_blank" class="btn resume-btn">View Resume</a>
-    </div>
-  </section>
-
-    <!-- Photography Section -->
-  <section id="photography" class="photography">
-    <h2>Photography</h2>
-    <div class="section-line"></div>
-    <p class="photo-intro">
-      I love capturing moments, patterns, and nature — here are a few of my favorite shots.
-    </p>
-    <br>
-    <div class="photo-grid">
-      <a href="images/photo1.jpg" class="photo-link"><img src="images/photo1.jpg" alt="Photography 1" /></a>
-      <a href="images/photo2.jpg" class="photo-link"><img src="images/photo2.jpg" alt="Photography 2" /></a>
-      <a href="images/photo3.jpg" class="photo-link"><img src="images/photo3.jpg" alt="Photography 3" /></a>
-      <a href="images/photo4.jpg" class="photo-link"><img src="images/photo4.jpg" alt="Photography 4" /></a>
-      <a href="images/photo5.jpg" class="photo-link"><img src="images/photo5.jpg" alt="Photography 5" /></a>
-      <a href="images/photo6.jpg" class="photo-link"><img src="images/photo6.jpg" alt="Photography 6" /></a>
-      <a href="images/photo7.jpg" class="photo-link"><img src="images/photo7.jpg" alt="Photography 7" /></a>
-      <a href="images/photo8.jpg" class="photo-link"><img src="images/photo8.jpg" alt="Photography 8" /></a>
-    </div>
-  </section>
-
-
-  <!-- Contact Section -->
-  <section id="contact" class="contact">
-    <h2>Get In Touch</h2>
-    <div class="section-line"></div>
-    <p>Feel free to reach out for collaborations, discussions, or creative ideas!</p><br>
-    <a href="mailto:jain.shreyas369@gmail.com" class="btn">Email Me</a>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>| Shreyas A Jain |</p>
-    <div class="social-icons">
-      <a href="https://github.com/ShreyasAJain" target="_blank" title="GitHub">
-        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" alt="GitHub" />
-      </a>
-      <a href="https://x.com/Shreyasjain910/" target="_blank" title="X (Twitter)">
-        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" />
-      </a>
-      <a href="https://www.instagram.com/shrey_yaz_/" target="_blank" title="Instagram">
-        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram" />
-      </a>
-      <a href="https://www.linkedin.com/in/shreyasajain" target="_blank" title="LinkedIn">
-        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" />
-      </a>
-    </div>
-  </footer>
-
-  <!-- Lightbox -->
-  <div id="lightbox" class="lightbox">
-    <span class="close">&times;</span>
-    <img class="lightbox-content" id="lightbox-img" />
-  </div>
-
-  <!-- Scripts -->
-  <script>
-    // Theme toggle
-    const toggle = document.getElementById("theme-toggle");
-    const body = document.body;
-    const logoImg = document.getElementById("logo-img");
-
-    if (localStorage.getItem("theme") === "dark") {
-      body.classList.add("dark-mode");
-      logoImg.src = "images/logo-light.png";
-    }
-
-    toggle.addEventListener("click", () => {
-      body.classList.toggle("dark-mode");
-      localStorage.setItem("theme", body.classList.contains("dark-mode") ? "dark" : "light");
-    });
-
-    // Lightbox
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImg = document.getElementById('lightbox-img');
-    const closeBtn = document.querySelector('.lightbox .close');
-
-    document.querySelectorAll('.photo-link').forEach(link => {
-      link.addEventListener('click', function(e){
-        e.preventDefault();
-        lightbox.style.display = 'block';
-        lightboxImg.src = this.href;
-      });
-    });
-
-    closeBtn.addEventListener('click', () => lightbox.style.display = 'none');
-    lightbox.addEventListener('click', (e) => {
-      if(e.target === lightbox) lightbox.style.display = 'none';
-    });
-
-    // Desktop horizontal scroll for project carousel
-    const carousel = document.querySelector('.project-carousel');
-    carousel.addEventListener('wheel', (evt) => {
-      if(window.innerWidth > 768){
-        evt.preventDefault();
-        carousel.scrollLeft += evt.deltaY;
-      }
-    });
-    
-  </script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shreyas A Jain | Engineering Portfolio</title>
+    <meta
+      name="description"
+      content="Shreyas A Jain — Electronics & Telecommunication Engineering student specializing in Embedded Systems, IoT, Robotics, and Software Development."
+    />
+    <meta property="og:title" content="Shreyas A Jain | Engineering Portfolio" />
+    <meta
+      property="og:description"
+      content="Projects in Embedded Systems, IoT, LoRa, Robotics, and Software Development, alongside Education, Achievements, and Photography."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://saj910.vercel.app/" />
+    <meta property="og:image" content="https://saj910.vercel.app/images/profile.webp" />
+    <link rel="canonical" href="https://saj910.vercel.app/" />
+    <link rel="icon" type="image/png" href="/images/logo-light.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        const stored = localStorage.getItem('theme');
+        if (stored === 'dark' || (!stored && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
